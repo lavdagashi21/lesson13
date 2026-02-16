@@ -1,0 +1,52 @@
+/* ul{
+    list-style-type: circle;
+    list-style-type: square;
+    /* list-style-image: url(../DJ-FB20-40-46-1000px.jpg); 
+}
+ol{
+    list-style-type: upper-roman;
+    list-style-type: lower-greek;
+} */
+
+ol{
+    background: #ffeeee;
+    padding: 15px;
+}
+
+ol li{
+    background: #ffe5e5;
+    padding: 10px;
+    margin-left: 30px;
+}
+
+ul{
+    border-left: 5px solid green;
+    list-style-type: none;
+    padding: 15px 25px;
+    font-size: 20px;
+    background: #f1f1f1;
+    /* border: 2px solid gray; */
+}
+
+/* ul li{
+    padding: 8px 16px;
+    border-bottom: 1px solid;
+} */
+
+td,th{
+    border: 1px solid black;
+    padding: 15px;
+}
+table{
+    border-collapse: collapse;
+}
+
+tbody tr:nth-child(odd){
+    background-color: #ff33cc;
+}
+
+tbody tr:nth-child(even){
+    background-color: #292c92;
+}
+
+
